@@ -14,67 +14,123 @@ const defaultProject = projects[0].id;
 const publications = [
   {
     project: 'population-dynamics',
-    authors: 'Freeman, J., Robinson, E., Bird, D., Hard, R. J., Mauldin, R. P., et al.',
-    year: 2024,
-    title: 'The long-term expansion and recession of human populations',
-    journal: 'Proceedings of the National Academy of Sciences, 121(12)',
-    doi: 'https://doi.org/10.1073/pnas.2312207121'
+    authors: 'Freeman, J. and E. Robinson',
+    year: 2026,
+    title: 'Long-term population dynamics following innovations in food production',
+    journal: 'Journal of Archaeological Method and Theory, 133:40',
+    doi: 'https://doi.org/10.1007/s10816-026-09770-8'
   },
   {
     project: 'population-dynamics',
-    authors: 'Freeman, J., Mauldin, R. P., Hard, R. J., Whisenhunt, M., et al.',
-    year: 2024,
-    title: 'Hunter-gatherer population expansion and intensification: Malthusian and Boserupian dynamics',
-    journal: 'Journal of Archaeological Method and Theory, 31(3)',
-    doi: 'https://doi.org/10.1007/s10816-024-09588-4'
+    authors: 'Freeman, J., A. Ahamann, R. J. Hard, and R. P. Mauldin',
+    year: 2025,
+    title: 'The effects of resources and population expansion on female–male protein consumption among hunter-gatherers',
+    journal: 'Journal of Archaeological Science, 181:106293',
+    doi: 'https://doi.org/10.1016/j.jas.2025.106293'
   },
   {
     project: 'population-dynamics',
-    authors: 'Freeman, J., Gil, A. F., Peralta, E. A., Franchetti, F., et al.',
+    authors: 'Freeman, J., A. F. Gil, E. A. Peralta, and G. Neme',
     year: 2024,
     title: 'A model of long-term population growth with an application to central west argentina',
-    journal: 'PLOS ONE, 19(8)',
+    journal: 'PLOS ONE, 19(8):e0307703',
     doi: 'https://doi.org/10.1371/journal.pone.0307703'
   },
   {
     project: 'population-dynamics',
-    authors: 'Freeman, J., Mauldin, R. P., Whisenhunt, M., Hard, R. J., Anderies, J. M.',
+    authors: 'Freeman, J., E. Robinson, D. Bird, R. P. Mauldin, R. J. Hard, and J. M. Anderies',
+    year: 2024,
+    title: 'The long-term expansion and recession of human population',
+    journal: 'Proceedings of the National Academy of Sciences, 121:e2312207121',
+    doi: 'https://doi.org/10.1073/pnas.2312207121'
+  },
+  {
+    project: 'population-dynamics',
+    authors: 'Lima, M., E. M. Gayo, S. A. Estay*, A. Gurruchaga*, E. Robinson, J. Freeman, C. Latorre, and D. Bird',
+    year: 2024,
+    title: 'Positive feedbacks in deep-time transitions of human populations',
+    journal: 'Philosophical Transactions of the Royal Society: Biological Sciences, 379:20220256',
+    doi: 'https://doi.org/10.1098/rstb.2022.0256'
+  },
+  {
+    project: 'population-dynamics',
+    authors: 'Freeman, J., R. P. Mauldin, M. Whisenhunt*, R. J. Hard, K. Solis*, and J. M. Anderies',
+    year: 2024,
+    title: 'Hunter-gatherer Population Expansion and Intensification: Malthusian and Boserupian Dynamics',
+    journal: 'The Journal of Archaeological Method and Theory, 31(3):761–781',
+    doi: 'https://doi.org/10.1007/s10816-023-09617-6'
+  },
+  {
+    project: 'population-dynamics',
+    authors: 'Freeman, J., R. P. Mauldin, M. Whisenhunt*, R. J. Hard, and J. M. Anderies',
     year: 2023,
     title: 'Repeated long-term population growth overshoots and recessions among hunter-gatherers',
-    journal: 'The Holocene, 33(10)',
-    doi: 'https://doi.org/10.1177/09596836231179884'
+    journal: 'The Holocene, 33:1163–1175',
+    doi: 'https://doi.org/10.1177/09596836231183072'
   },
   {
     project: 'population-dynamics',
-    authors: 'Peralta, E. A., Freeman, J., Gil, A. F.',
+    authors: 'Peralta, E. A., J. Freeman, and A. Gil',
     year: 2023,
-    title: 'Population expansion and intensification from a malthus-boserup perspective: A multiproxy approach in central western Argentina',
-    journal: 'Quaternary International, 667-668',
-    doi: 'https://doi.org/10.1016/j.quaint.2023.02.012'
+    title: 'Population expansion and intensification from a Malthus-Boserup perspective: A multiproxy approach in Central Western Argentina',
+    journal: 'Quaternary International, in press',
+    doi: 'https://doi.org/10.1016/j.quaint.2023.08.013'
   },
   {
     project: 'population-dynamics',
-    authors: 'Peralta, E. A., López, J. M., Freeman, J., Abbona, C., Franchetti, F., et al.',
+    authors: 'Peralta, E. A., J. M. López, J. Freeman, C. Abbona, F. Franchetti, M. J. Ots, P. Cahiza, G. A. Neme, and A. F. Gil',
     year: 2022,
     title: 'Past maize consumption correlates with population change in central western Argentina',
-    journal: 'Journal of Anthropological Archaeology, 68',
+    journal: 'Journal of Anthropological Archaeology, 68:101457',
     doi: 'https://doi.org/10.1016/j.jaa.2022.101457'
   },
   {
     project: 'population-dynamics',
-    authors: 'Freeman, J., Anderies, J. M., Beckman, N. G., Robinson, E., Baggio, J. A., et al.',
+    authors: 'Freeman, J., J. M. Anderies, N. G. Beckman, E. Robinson, J. A. Baggio, B. Bird*, C. Nicholson, J. B. Finley, J. M. Capriles, A. F. Gil, D. Byers, E. Gayo, and C. Latorre',
     year: 2021,
     title: 'Landscape engineering impacts the long-term stability of agricultural populations',
-    journal: 'Human Ecology, 49(4)',
+    journal: 'Human Ecology: An interdisciplinary journal, 49(4):369–382',
     doi: 'https://doi.org/10.1007/s10745-021-00243-1'
   },
   {
     project: 'population-dynamics',
-    authors: 'Freeman, J., Hard, R. J., Mauldin, R. P., Anderies, J. M.',
+    authors: 'Freeman, J., R. J. Hard, R. P. Mauldin, and J. M. Anderies',
     year: 2021,
-    title: 'Radiocarbon data may support a malthus-boserup model of hunter-gatherer population expansion',
-    journal: 'Journal of Anthropological Archaeology, 63',
+    title: 'Radiocarbon data may support a Malthus–Boserup model of population growth',
+    journal: 'Journal of Anthropological Archaeology, 63:101321',
     doi: 'https://doi.org/10.1016/j.jaa.2021.101321'
+  },
+  {
+    project: 'population-dynamics',
+    authors: 'Robinson, E., R. K. Bocinsky, D. Bird*, J. Freeman, and R. L. Kelly',
+    year: 2021,
+    title: 'Dendrochronological dates confirm a Late Prehistoric population decline in the American Southwest derived from radiocarbon dates',
+    journal: 'Philosophical Transactions of the Royal Society: B, 376:20190718',
+    doi: 'http://dx.doi.org/10.1098/rstb.2019.0718'
+  },
+  {
+    project: 'population-dynamics',
+    authors: 'Freeman, J., E. Robinson, D. Bird*, N. Beckman, J. A. Baggio, and J. M. Anderies',
+    year: 2020,
+    title: 'The Global Ecology of Human Population Density and Interpreting Changes in Paleo-Population Density',
+    journal: 'Journal of Archaeological Science, 120:105168',
+    doi: 'https://doi.org/10.1016/j.jas.2020.105168'
+  },
+  {
+    project: 'population-dynamics',
+    authors: 'Bird, D., J. Freeman, E. Robinson, G. Maughan*, J. B. Finley, P. M. Lambert, and R. L. Kelly',
+    year: 2020,
+    title: 'A first empirical analysis of population stability in North America using radiocarbon records',
+    journal: 'The Holocene, 30:1345–1359',
+    doi: 'https://doi.org/10.1177/0959683620919975'
+  },
+  {
+    project: 'population-dynamics',
+    authors: 'Freeman, J., J. M. Anderies, R. P. Mauldin, and R. J. Hard',
+    year: 2019,
+    title: 'Should I stay or should I go? The emergence of partitioned land use among human foragers',
+    journal: 'PLoS ONE, 14(7):e0218440',
+    doi: 'https://doi.org/10.1371/journal.pone.0218440'
   },
   {
     project: 'population-dynamics',
